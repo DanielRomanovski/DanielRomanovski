@@ -4,7 +4,7 @@
 
 `software engineer` · `rope access technician`
 
-I'm intrested in **Computer Science**. I frequently build side projects that I am passionate about, and love exploring new systems.
+I'm interested in **Computer Science**. I frequently build side projects that I am passionate about, and love exploring new systems.
 
 - I also do rope access and rock climbing on the side.
 
